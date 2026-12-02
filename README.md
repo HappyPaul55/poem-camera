@@ -256,7 +256,13 @@ is added.
 - Icons are generated from `public/icons/brand-mark.svg` (a solid ink camera,
   zoomed in tight on an electric-yellow tile) with `bun run icons` (the `favicons` package via
   `scripts/generate-icons.mjs`). Replace the SVG and re-run the script to rebrand.
-  The social/Open Graph image is `public/icons/apple-touch-icon-1024x1024.png`.
+- Social cards are generated from `scripts/og-card.html` with `bun run cards`
+  (Playwright, via `scripts/render-cards.ts`; run `bunx playwright install
+  chromium` once). It writes
+  `public/og-image.png` (1200×630, the Open Graph / Twitter card) and
+  `.github/social-preview.png` (1280×640, for GitHub's Settings → General →
+  Social preview, where it has to be uploaded by hand). Bump `ogImageVersion`
+  in `Seo.astro` when the card changes so clients refetch it.
 - Fonts are self-hosted latin-subset woff2 files in `public/fonts/`: Space Grotesk
   (variable, display + body) and Space Mono (400/700, labels). Space Grotesk is
   preloaded in `src/layouts/BaseLayout.astro`. To swap typefaces, update the
