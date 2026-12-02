@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Poem Camera — an ink camera on an electric-yellow tile">
-  <rect width="64" height="64" rx="14" fill="#FFD400"/>
-  <g fill="none" stroke="#0C0D0A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M11 25h6l3.5-5.5h13L37 25h6a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5V30a5 5 0 0 1 5-5Z"/>
-    <circle cx="27" cy="37" r="8.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Poem Camera — a solid ink camera zoomed in on an electric-yellow tile">
+  <defs>
+    <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#FFD400"/>
+    <g transform="translate(32 32) scale(.8) translate(-32 -32)">
+      <path d="M8 15l7-10h26l7 10Z" fill="#0C0D0A"/>
+      <rect x="-12" y="14" width="88" height="58" rx="6" fill="#0C0D0A"/>
+      <circle cx="32" cy="42" r="16" fill="#FFD400"/>
+      <circle cx="32" cy="42" r="8" fill="#0C0D0A"/>
+    </g>
   </g>
-  <circle cx="27" cy="37" r="2.6" fill="#0C0D0A"/>
 </svg>
