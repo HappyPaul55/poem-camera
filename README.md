@@ -253,8 +253,8 @@ is added.
 
 ## Icons and fonts
 
-- Icons are generated from `public/icons/brand-mark.svg` (an ink camera on an
-  electric-yellow tile) with `bun run icons` (the `favicons` package via
+- Icons are generated from `public/icons/brand-mark.svg` (a solid ink camera,
+  zoomed in tight on an electric-yellow tile) with `bun run icons` (the `favicons` package via
   `scripts/generate-icons.mjs`). Replace the SVG and re-run the script to rebrand.
   The social/Open Graph image is `public/icons/apple-touch-icon-1024x1024.png`.
 - Fonts are self-hosted latin-subset woff2 files in `public/fonts/`: Space Grotesk

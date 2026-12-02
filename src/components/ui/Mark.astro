@@ -16,17 +16,12 @@ const { class: className = "", size = 30 } = Astro.props;
   focusable="false"
 >
   <rect width="64" height="64" rx="14" fill="#FFD400"></rect>
-  <g
-    fill="none"
-    stroke="#0C0D0A"
-    stroke-width="4"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  >
-    <path
-      d="M11 25h6l3.5-5.5h13L37 25h6a5 5 0 0 1 5 5v15a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5V30a5 5 0 0 1 5-5Z"
-    ></path>
-    <circle cx="27" cy="37" r="8.5"></circle>
+  <!-- The favicon's solid camera, scaled to 66% so the yellow tile keeps its
+       rounded silhouette against the ink header and footer. -->
+  <g transform="translate(32 32) scale(.66) translate(-32 -32)">
+    <path d="M8 15l7-10h26l7 10Z" fill="#0C0D0A"></path>
+    <rect x="-12" y="14" width="88" height="58" rx="6" fill="#0C0D0A"></rect>
+    <circle cx="32" cy="42" r="16" fill="#FFD400"></circle>
+    <circle cx="32" cy="42" r="8" fill="#0C0D0A"></circle>
   </g>
-  <circle cx="27" cy="37" r="2.6" fill="#0C0D0A"></circle>
 </svg>
